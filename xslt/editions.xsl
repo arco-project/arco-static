@@ -142,7 +142,7 @@
                                                         </li>
                                                     </ul>
                                                 </li>
-                                            </xsl:if>x
+                                            </xsl:if>
                                             <li class="nav-item">
                                                 <a class="nav-link" href="#commentary">Commentary</a>
                                             </li>
